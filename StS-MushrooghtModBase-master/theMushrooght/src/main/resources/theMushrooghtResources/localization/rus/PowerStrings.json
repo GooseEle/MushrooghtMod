@@ -1,0 +1,107 @@
+{
+        "theMushrooght:i1SporePower": {
+                "NAME": "Споры",
+                "DESCRIPTIONS": [
+                        "За каждый слой, ",
+                        " получает на #b10% больше урона от #yАьак. Уменьшается в 3 раза в конце хода.",
+                        " (Получает на #b",
+                        "% mбольше урона)"
+                ]
+        },
+        "theMushrooght:i2WeaknessSporePower": {
+                "NAME": "Ослабляющие споры",
+                "DESCRIPTIONS": [
+                        "За каждый слой, ",
+                        " наносит на #b10% меньше урона от #yАтак. Не более #b55%. Уменьшается в 3 раза в конце хода.",
+                        " (Наносит на #b",
+                        "% меньше урона)",
+                        "(Наносит на #b55% меньше урона)"
+                ]
+        },
+        "theMushrooght:i3UnsafeBlockPower": {
+                "NAME": "Ненадёжная защита",
+                "DESCRIPTIONS": [
+                        "Даёт #b",
+                        " #yЗащиты в начале след. хода. #yЗащита не исчезает в конце этого хода. Вы получаете на #b50% меньше #yBlock защиты от карт."
+                ]
+        },
+        "theMushrooght:i4GodFormPower": {
+                "NAME": "Облик господа",
+                "DESCRIPTIONS": [
+                        "Уменьшает слои отриц. эффекты на #b",
+                        " , в конце вашего хода."
+                ]
+        },
+        "theMushrooght:i5PaganismPower": {
+                "NAME": "Язычник",
+                "DESCRIPTIONS": [
+                        "Добавляет #b",
+                        " #yОтходняк в стопку сброса в начале хода."
+                ]
+        },
+        "theMushrooght:i6MyceliumPower": {
+                "NAME": "Мицелий",
+                "DESCRIPTIONS": [
+                        "Наносит #b",
+                        " урона и уменьшается в 2 раза в ответ на каждую атаку."
+                ]
+        },
+        "theMushrooght:i7ConstrainedPower": {
+                "NAME": "Давление",
+                "DESCRIPTIONS": [
+                        "Получите #b",
+                        " #yСилы и #yЛовкости в конце этого хода."
+                ]
+        },
+        "theMushrooght:i8LassitudePower": {
+                "NAME": "Усталость",
+                "DESCRIPTIONS": [
+                        "Уменьшает урон и #yЗащиту от карт на #b",
+                        "."
+                ]
+        },
+        "theMushrooght:i12MonDexterityPower": {
+                "NAME": "Ловкость",
+                "DESCRIPTIONS": [
+                        "Если есть защита #yBlock в конце хода, получает #b",
+                        "Если есть защита #yBlock в конце хода, теряет #b",
+                        " #yЗащиты."
+                ]
+        },
+        "theMushrooght:i13ChillingCalmPower": {
+                "NAME": "Chilling Calm",
+                "DESCRIPTIONS": [
+                        "Enter #yCalm at the start of your turn."
+                ]
+        },
+        "theMushrooght:i14GodComingPower": {
+                "NAME": "God Coming",
+                "DESCRIPTIONS": [
+                        "Enter #yDivinity at the start of your turn."
+                ]
+        },
+        "theMushrooght:i15PutridHeartPower": {
+                "NAME": "Гнилое сердце",
+                "DESCRIPTIONS": [
+                        "В начале хода добавляет #b",
+                        " #yСтранный #yпаразит в стопку сброса и вы берёте #b",
+                        " карту.",
+                        " карты."
+                ]
+        },
+        "theMushrooght:i16LunacyEvolvePower": {
+                "NAME": "Безумная эволюция",
+                "DESCRIPTIONS": [
+                        "Даёт #b",
+                        " #yМицелия, когда Вы вытягиваете #yСтатус или #yПроклятие."
+                ]
+        },
+        "theMushrooght:i17BizarreParasitePower": {
+                "NAME": "Странный паразит",
+                "DESCRIPTIONS": [
+                        "Воссполните #b",
+                        " ОЗ в конце боя, до #b11 за бой.",
+                        " ОЗ в конце боя, до #b5 за бой."
+                ]
+        }
+}

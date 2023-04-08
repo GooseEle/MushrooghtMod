@@ -1,0 +1,56 @@
+{
+  "theMushrooght:i1OvergrownMushroomRelic": {
+    "NAME": "Приросший Гриб",
+    "FLAVOR": "Этот гриб на вас с тех пор как вы очнулись... И кажется он проник прямиком в ваш мозг.",
+    "DESCRIPTIONS": [
+      "В конце хода вы теряете 2 сразу #yСлабости, #yУязимости и #yХрукости, а не 1."
+    ]
+  },
+  "theMushrooght:PlaceholderRelic2": {
+    "NAME": "Placeholder Relic 2",
+    "FLAVOR": "You feel stronger.",
+    "DESCRIPTIONS": [
+      "At the start of each combat, gain #b1 #yStrength."
+    ]
+  },
+  "theMushrooght:DefaultClickableRelic": {
+    "NAME": "Right-Clicky Relic",
+    "FLAVOR": "The more you right-click it, the more orbs you've evoked in your lifetime.",
+    "DESCRIPTIONS": [
+      "[#2aecd7]Usable [#2aecd7]once [#2aecd7]per [#2aecd7]turn.[] NL #yEvoke your rightmost Orb.",
+      "YOU ARE MINE!"
+    ]
+  },
+  "theMushrooght:BottledPlaceholderRelic": {
+    "NAME": "Bottled Placeholder",
+    "FLAVOR": "What is this?",
+    "DESCRIPTIONS": [
+      "Choose a card. Whenever you take play any card, draw the chosen card.",
+      "Whenever you play a card, draw ",
+      ".",
+      "Select a card to bottle for "
+    ]
+  },
+  "theMushrooght:i2FightsForDummiesRelic": {
+    "NAME": "Битвы Для Чайников",
+    "FLAVOR": "Старая книга которую вам **** *н*м *и**** ****. Эх, старые добрые времена.",
+    "DESCRIPTIONS": [
+      "Если вы играли в ходу только Оборона и карты содержащие «Удар» в названии, вы получите ",
+      "[E] в следующем ходу."
+    ]
+  },
+  "theMushrooght:i3FertileCorpseRelic": {
+    "NAME": "Закуска",
+    "FLAVOR": "Можно было бы сделать не плохое чучело. Если бы не грибы.",
+    "DESCRIPTIONS": [
+      "В начале боя добавляет в руку карту Грибной рост. Она стоит 0 в этом ходу."
+    ]
+  },
+  "theMushrooght:i11GigaparasiteRelic": {
+    "NAME": "Паразит-переросток",
+    "FLAVOR": "Этот паразит СЛИШКОМ большой. Где торговец его вообще достал?",
+    "DESCRIPTIONS": [
+      "Макмальное лечение от Странный паразит увеличено до #b11."
+    ]
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "theMushrooght:i1Strike": {
+    "NAME": "Удар",
+    "DESCRIPTION": "Наносит !D! урона."
+  },
+  "theMushrooght:i2Defend": {
+    "NAME": "Оборона",
+    "DESCRIPTION": "Даёт !B! Защиты."
+  },
+  "theMushrooght:i3DrainPower": {
+    "NAME": "Вытягивание сил",
+    "DESCRIPTION": "Наносит !D! урона случ. врагу !M! раза. NL ВСЕ враги теряют !theMushrooght:SecondMagic! Силы до конца своего хода. NL Сжигается."
+  },
+  "theMushrooght:i4Spore": {
+    "NAME": "Споры",
+    "DESCRIPTION": "Даёт !M! themushrooght:Мицелия. NL themushrooght:Быстрый_рост."
+  },
+  "theMushrooght:i5KeepInLine": {
+    "NAME": "Держать строй",
+    "DESCRIPTION": "Даёт !B! Защиты. NL Даёт !M! themushrooght:Мицелия."
+  },
+  "theMushrooght:i6MushroomGrowth1": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Даёт !B! Защиты. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i7SporeCloud": {
+    "NAME": "Облако спор",
+    "DESCRIPTION": "Накладывает !M! themushrooght:Споры на ВСЕХ врагов."
+  },
+  "theMushrooght:i8Propagation": {
+    "NAME": "Распространение",
+    "DESCRIPTION": "Накладывает !M! themushrooght:Ослабляющие_споры на ВСЕХ врагов."
+  },
+  "theMushrooght:i9Assimilation": {
+    "NAME": "Ассимиляция",
+    "DESCRIPTION": "Накладывает !theMushrooght:SecondMagic! themushrooght:Ослабляющие_Споры и !M! themushrooght:Споры на ВСЕХ врагов. NL Сжигается."
+  },
+  "theMushrooght:i10Consumedmind": {
+    "NAME": "Поглощённый разум",
+    "DESCRIPTION": "Эфирная. NL Даёт !M! themushrooght:Ненадёжной Защиты."
+  },
+  "theMushrooght:i11Provocation": {
+    "NAME": "Провокация",
+    "DESCRIPTION": "Накладывает 2 временные Силы на ВСЕХ врагов. NL Даёт !M! themushrooght:Ненадёжной Защиты."
+  },
+  "theMushrooght:i12Allelopathy": {
+    "NAME": "Аллелопатия",
+    "DESCRIPTION": "Добавляет в руку 2 *Странный *паразит. NL Даёт [E]. NL Сжигается.",
+    "UPGRADE_DESCRIPTION": "Добавляет в руку 2 *Странный *паразит. NL Даёт [E] [E]. NL Сжигается."
+  },
+  "theMushrooght:i13TrueFunk": {
+    "NAME": "Чужая воля",
+    "DESCRIPTION": "Даёт !B! Защиты. NL Сжигает 2 случ. карты.",
+    "UPGRADE_DESCRIPTION": "Даёт !B! Защиты. NL Сжигает до 2 выбранных в руке карт."
+  },
+  "theMushrooght:i14OldTricks": {
+    "NAME": "Старые трюки",
+    "DESCRIPTION": "Добавляет в руку 1 *Странный *паразит. NL Даёт !M! Силы и !M! Ловкости. NL Отнимает !M! Силы и !M! Ловкости в конце вашего хода."
+  },
+  "theMushrooght:i15Psilocin": {
+    "NAME": "Псилоцин",
+    "DESCRIPTION": "Накладывает !theMushrooght:SecondMagic! Яда."
+  },
+  "theMushrooght:i16Reflexion": {
+    "NAME": "Рефлексы",
+    "DESCRIPTION": "Вы берёте !theMushrooght:SecondMagic! карту. NL Даёт !M! themushrooght:Ненадёжной Защиты.",
+    "UPGRADE_DESCRIPTION": "Вы берёте !theMushrooght:SecondMagic! карты. NL Даёт !M! themushrooght:Ненадёжной Защиты."
+  },
+  "theMushrooght:i17Woe": {
+    "NAME": "Головная боль",
+    "DESCRIPTION": "Добавляет в руку случ. Необычную карту. NL В этом ходу она стоит 0. NL Сжигается."
+  },
+  "theMushrooght:i18BadInstincts": {
+    "NAME": "Плохая реакция",
+    "DESCRIPTION": "Начальная. NL Даёт !M! themushrooght:Ненадёжной Защиты. NL Даёт 3 themushrooght:Мицелия. NL Сжигается."
+  },
+  "theMushrooght:i19Inviolable": {
+    "NAME": "Неприкосновенный",
+    "DESCRIPTION": "Начальная. NL Даёт !M! themushrooght:Мицелия. NL Сжигается."
+  },
+  "theMushrooght:i20MushroomGrowth2": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Даёт !M! themushrooght:Ненадёжной Защиты. NL След. разыгранная Атака стоит 0. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i21MushroomGrowth3": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Вы берёте !M! карты. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i22MushroomGrowth4": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Накладывает !M! Яда на случ. врага 4 раза. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i23MushroomGrowth5": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Накладывает !M! Яда и 1 Уязвимости на ВСЕХ врагов. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i24Curselyst": {
+    "NAME": "Проклизатор",
+    "DESCRIPTION": "Удваивает наложенный на врага Яд. NL Сжигает 2 случ. карты. NL Сжигается.",
+    "UPGRADE_DESCRIPTION": "Double the enemy's Яд. NL Сжигает до 2 выбранных в руке карт. NL Сжигается."
+  },
+  "theMushrooght:i25Chytridiomycota": {
+    "NAME": "Ризомицелий",
+    "DESCRIPTION": "Добавляет в руку 2 *Странный *паразит. NL Даёт !B! Защиты."
+  },
+  "theMushrooght:i26Endomycorrhiza": {
+    "NAME": "Эндомикориза",
+    "DESCRIPTION": "Добавляет в руку *Странный *паразит. NL Даёт [E]. NL Сжигается.",
+    "UPGRADE_DESCRIPTION": "Добавляет в руку *Странный *паразит. NL Даёт [E] [E]. NL Сжигается."
+
+  },
+  "theMushrooght:i27Ectomycorrhiza": {
+    "NAME": "Эктомикориза",
+    "DESCRIPTION": "Даёт !B! Защиты. NL Улучшает 2 карты в руке до конца боя.",
+    "UPGRADE_DESCRIPTION": "Даёт !B! Защиты. NL Улучшает ВСЕ карты в руке до конца боя."
+  },
+  "theMushrooght:i28Velum": {
+    "NAME": "Плёнка",
+    "DESCRIPTION": "Сжигает все карты в руке, кроме Навыков. NL Даёт [E] за каждую Сожжёную карту."
+  },
+  "theMushrooght:i29Rhizoctonia": {
+    "NAME": "Ризоктонии",
+    "DESCRIPTION": "Сжигает все карты в руке, кроме Талантов. NL Даёт [E] и восполняет 1 ОЗ за каждую Сожжёную карту."
+  },
+  "theMushrooght:i30Sclerotium": {
+    "NAME": "Склероции",
+    "DESCRIPTION": "Даёт !B! Защиты. NL Даёт 1 Артефакта. NL Сжигается."
+  },
+  "theMushrooght:i31MonotropoidMycorrhiza": {
+    "NAME": "Эктоэндомикориза",
+    "DESCRIPTION": "Неиграбельная. NL Добавляет карты *Эндомикориза и *Эктомикориза в руку и Сжигается, когда вы её берёте",
+    "UPGRADE_DESCRIPTION": "Неиграбельная. NL Добавляет карты *Эндомикориза и *Эктомикориза в руку, даёт [E] и Сжигается, когда вы её берёте"
+  },
+  "theMushrooght:i32FairyRing": {
+    "NAME": "Ведьмин круг",
+    "DESCRIPTION": "Эфирная. NL Даёт случ. зелье. NL Накладывает !theMushrooght:SecondMagic! Яда на ВСЕХ врагов. NL Сжигается."
+  },
+  "theMushrooght:i33MushroomGrowth6": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Даёт !M! themushrooght:Мицелия. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i34MushroomGrowth7": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Даёт [E]. NL Вы берёте !M! карту. NL themushrooght:Быстрый_рост. NL Сжигается.",
+    "UPGRADE_DESCRIPTION": "Даёт [E]. NL Вы берёте !M! карты. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i35Forcing": {
+    "NAME": "Стимуляция",
+    "DESCRIPTION": "Неиграбельная. NL Вы кладёте в руку выбранную Сожжёную карту и эта карта Сжигается, когда вы её берёте."
+  },
+  "theMushrooght:i36Stroma": {
+    "NAME": "Стромы",
+    "DESCRIPTION": "Вы перетасовываете ВСЕ свои карты в стопку добора. Вы берёте !M! карты. NL Сжигается."
+  },
+  "theMushrooght:i37Commensalism": {
+    "NAME": "Комменсализм",
+    "DESCRIPTION": "В этом ходу следующая карта разыграется дважды."
+  },
+  "theMushrooght:i38FenceOff": {
+    "NAME": "Огородиться",
+    "DESCRIPTION": "Неиграбельная. NL Даёт !M! themushrooght:Мицелия и вы берёте 1 карту, когда вы её берёте."
+  },
+  "theMushrooght:i39Adapting": {
+    "NAME": "Адаптация",
+    "DESCRIPTION": "Неиграбельная. NL Вы кладёте 1 выбранную карту из стопки добора в руку, когда вы её берёте."
+  },
+  "theMushrooght:i40Calmness": {
+    "NAME": "Спокойстие",
+    "DESCRIPTION": "Неиграбельная. NL Оставляется. NL Защита не исчезнет в начале вашего хода, если эта карта в руке"
+  },
+  "theMushrooght:i41Haustoria": {
+    "NAME": "Гаустория",
+    "DESCRIPTION": "Даёт !B! Защиты. NL Наносит !D! урона."
+  },
+  "theMushrooght:i42PowderyMildew": {
+    "NAME": "Пепельница",
+    "DESCRIPTION": "Наносит !D! урона дважды. NL Увеличивает урон ВСЕХ Пепельниц в этом бою на 1."
+  },
+  "theMushrooght:i43MushroomGrowth8": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Наносит !D! урона ВСЕМ врагам. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i44MushroomGrowth9": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Наносит !D! урона. NL Даёт [E] в след. ходу. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i45MushroomGrowth10": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Наносит !D! урона. NL Вы берёте !M! карту. NL themushrooght:Быстрый_рост. NL Сжигается.",
+    "UPGRADE_DESCRIPTION": "Наносит !D! урона. NL Вы бёрете !M! карты. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i46MycelialCord": {
+    "NAME": "Шнуры",
+    "DESCRIPTION": "Даёт !B! Защиты. NL Наносит !D! урона."
+  },
+  "theMushrooght:i47Rhizomorph": {
+    "NAME": "Ризоморфы",
+    "DESCRIPTION": "Даёт !B! Защиты. NL Наносит !D! урона."
+  },
+  "theMushrooght:i48PurestIre": {
+    "NAME": "Чистейшая ярость",
+    "DESCRIPTION": "Наносит !D! урона. NL Даёт !M! themushrooght:Мицелия. NL Добавляет свою копию в стопку сброса и добора. NL Сжигается."
+  },
+  "theMushrooght:i49LearnRussianStrike": {
+    "NAME": "МЫШЬечный удар",
+    "DESCRIPTION": "Наносит !D! урона. NL Наносит по 3 доп. урона за КАЖДУЮ карту в колоде, содержащую «Удар» в названии."
+  },
+  "theMushrooght:i50FightToTheDeath": {
+    "NAME": "Битва насмерть",
+    "DESCRIPTION": "Можно разыграть, если в руке только карты Атаки. NL Наносит на 1 больше урона после каждой потери ваши ОЗ в этом бою. NL Наносит !D! урона."
+  },
+  "theMushrooght:i51WellLaidStrike": {
+    "NAME": "Спланированный удар",
+    "DESCRIPTION": "Наносит !D! урона. NL Вы кладёте след. разыгранную в этом ходу карту на верх стопки добора."
+  },
+  "theMushrooght:i52Chemotropism": {
+    "NAME": "Хемотрофизм",
+    "DESCRIPTION": "Сбивает всю Защиту врага. NL Наносит !D! урона. NL Накладывает !theMushrooght:SecondMagic! Яда."
+  },
+  "theMushrooght:i53Appressorium": {
+    "NAME": "Аппрессорий",
+    "DESCRIPTION": "Наносит !D! урона. NL Накладывает !theMushrooght:SecondMagic! themushrooght:Ослабляющие_Споры и !M! themushrooght:Споры."
+  },
+  "theMushrooght:i54RustyStrike": {
+    "NAME": "Ржавый удар",
+    "DESCRIPTION": "Наносит !D! урона. NL Накладывает !theMushrooght:SecondMagic! Яда."
+  },
+  "theMushrooght:i55MushroomGrowth11": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Наносит !D! урона. NL Даёт !M! Защиты, когда вы атакуете выбранного врага. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i56MushroomGrowth12": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Наносит !D! урона. NL Даёт !B! Защиты. NL Навсегда повышает даваемую этой картой Защиту на 3. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i57MushroomGrowth13": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Наносит !D! урона !M! раз. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i58MushroomGrowth14": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Наносит по !D! урона за каждую Атаку в руке. NL themushrooght:Быстрый_рост. NL Сжигается.",
+    "EXTENDED_DESCRIPTION": [
+      " NL (В руке ",
+      " карта Атаки.",
+      " карт(ы) Атаки)."
+    ]
+  },
+  "theMushrooght:i59Amensalism": {
+    "NAME": "Аменсализм",
+    "DESCRIPTION": "Наносит !D! урона. NL Эта карта считается как карта содержащая «Удар» в названии."
+  },
+  "theMushrooght:i60Allelopathy": {
+    "NAME": "Аллелопатия",
+    "DESCRIPTION": "Наносит !D! урона. NL Даёт 2 Хрупкости."
+  },
+  "theMushrooght:i61Inquiline": {
+    "NAME": "Инквилинизм",
+    "DESCRIPTION": "Наносит !D! урона. NL Сбивает 1 *Панцирь и *Металлизация с врага. Накладывает 1 Уязвимость."
+  },
+  "theMushrooght:i62Compost": {
+    "NAME": "Компост",
+    "DESCRIPTION": "Наносит !D! урона. NL Убив врага, даёт [E] [E] [E]."
+  },
+  "theMushrooght:i63Massacre": {
+    "NAME": "Мясорубрка",
+    "DESCRIPTION": "Эфирная. NL Наносит !D! урона."
+  },
+  "theMushrooght:i64StrikeWithRecoil": {
+    "NAME": "Удар с отдачей",
+    "DESCRIPTION": "Наносит !D! урона. NL Добавляет 1 *Странный *паразит в стопку сброса ."
+  },
+  "theMushrooght:i65Hypha": {
+    "NAME": "Гифа",
+    "DESCRIPTION": "Даёт !B! Защиты. NL Наносит !D! урона."
+  },
+  "theMushrooght:i66FlashOfRust": {
+    "NAME": "Ржавый след",
+    "DESCRIPTION": "Наносит !D! урона. NL Даёт [E]."
+  },
+  "theMushrooght:i67MushroomGrowth15": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Наносит !D! урона. NL Даёт themushrooght:Мицелия, равную кол-ву нанесённого урона по ОЗ врага. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i68MushroomGrowth16": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Наносит !D! урона. NL Даёт !M! Силы, если последняя разыгранная карта в этом бою - Талант. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i69Neutralism": {
+    "NAME": "Нейтрализм",
+    "DESCRIPTION": "Даёт 1 Силы, Ловкости и [E]. NL Накладывает 2 themushrooght:Ослабляющие_Споры на ВСЕХ врагов.",
+    "UPGRADE_DESCRIPTION": "Даёт 1 Силы, Ловкости, [E] и 3 themushrooght:Мицелия. NL Накладывает 2 themushrooght:Ослабляющие_Споры на ВСЕХ врагов."
+  },
+  "theMushrooght:i70Protocooperation": {
+    "NAME": "Протокооперация",
+    "DESCRIPTION": "Даёт !M! Силы. NL Накладывает !M! Ловкости на ВСЕХ врагов."
+  },
+  "theMushrooght:i71MushroomGrowth17": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Даёт !M! Защиты в конце каждого вашего хода. NL Накладывает 1 themushrooght:Споры на ВСЕХ врагов. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i72MushroomGrowth18": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Накладывает !M! Яда на ВСЕХ врагов в начале каждого вашего хода. NL Накладывает 3 themushrooght:Споры на ВСЕХ врагов. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i73Competition": {
+    "NAME": "Конкуренция",
+    "DESCRIPTION": "Даёт !M! Ловкости. NL Накладывает 1 Силы и !theMushrooght:SecondMagic! themushrooght:Ослабляющие_Споры на ВСЕХ врагов."
+  },
+  "theMushrooght:i74Homostasis": {
+    "NAME": "Гомеостаз",
+    "DESCRIPTION": "Восполняет 6 ОЗ. NL Даёт !M! themushrooght:Мицелия. NL Накладывает 2 themushrooght:Споры на ВСЕХ врагов."
+  },
+  "theMushrooght:i75GodForm": {
+    "NAME": "Облик господа",
+    "DESCRIPTION": "Эфирная. NL Снимает 1 слой отриц. эффекта и добавляет *Отходняк в стопку сброса.",
+    "UPGRADE_DESCRIPTION": "Снимает 1 слой отриц. эффекта и добавляет *Отходняк в стопку сброса."
+  },
+  "theMushrooght:i76PutridHeart": {
+    "NAME": "Гнилое сердце",
+    "DESCRIPTION": "Вы получаете 1 *Странный *паразит в стопку сброса и вы берёте 1 карту в начале вашего хода.",
+    "UPGRADE_DESCRIPTION": "Начальная. NL Вы получаете 1 *Странный *паразит в стопку сброса и вы берёте 1 карту в начале вашего хода."
+  },
+  "theMushrooght:i77MushroomGrowth19": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Враг получает !M! урона, когда вы накладываете на него отриц. эффект. NL Накладывает 3 themushrooght:Споры на ВСЕХ врагов. NL themushrooght:Быстрый_рост. NL Сжигается."
+  },
+  "theMushrooght:i78LunacyEvolve": {
+    "NAME": "Безумная эволюция",
+    "DESCRIPTION": "Вы получаете !M! themushrooght:Мицелия, когда берёте Статус или Проклятие. NL Накладывает 1 themushrooght:Ослабляющие_Споры на ВСЕХ врагов."
+  },
+  "theMushrooght:i79UtterMastery": {
+    "NAME": "Абсолютное мастерство",
+    "DESCRIPTION": "Даёт 1 Защиту и наносит 1 урона ВСЕМ врагам, когда вы разыгрываете карту.",
+    "UPGRADE_DESCRIPTION": "Начальная. Даёт 1 Защиту и наносит 2 урона ВСЕМ врагам, когда вы разыгрываете карту"
+  },
+  "theMushrooght:i80Bogue": {
+    "NAME": "Отходняк",
+    "DESCRIPTION": "Неиграбельная. NL Эфирная. NL Отнимает 1 Силы и Ловкости в конце вашего хода, если эта карта в руке. NL Вы становитесь сильнее."
+  },
+  "theMushrooght:i81BizarreParasite": {
+    "NAME": "Странный паразит",
+    "DESCRIPTION": "Неиграбельная. NL Восполняет 1 ОЗ и берёте 1 карту, когда Сжигается."
+  },
+  "theMushrooght:i82Mycoheterotrophy": {
+    "NAME": "Микогетеротрофия",
+    "DESCRIPTION": "Неиграбельная. NL Вы получаете 1 Хрупкости в конце вашего хода, если эта карта в руке."
+  },
+  "theMushrooght:i83MushroomGrowth20": {
+    "NAME": "Быстрый рост",
+    "DESCRIPTION": "Неиграбельная. NL Оставляется. NL Добавляет *Паразит в стопку сброса, когда Сжигается."
+  }
+  //,
+  //"theMushrooght:i94PersonalHell": {
+  //"NAME": "Personal Hell",
+  //"DESCRIPTION": "Welcome to your little personal hell.",
+  //"UPGRADE_DESCRIPTION": "Welcome to your personal [#980002]HELL[].",
+  //"EXTENDED_DESCRIPTION": ["@CAW!@ NL @CAAAW@"]
+  //}
+  }
+
